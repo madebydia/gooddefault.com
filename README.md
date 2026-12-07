@@ -32,9 +32,11 @@ This repo is the continuation of the older household product catalog project, wi
   freshness follows commits, not content dates.
 - Tailwind loads from `cdn.tailwindcss.com` (console warning only); dark mode
   via `dark-mode.css` + `prefers-color-scheme`.
-- `www.gooddefault.com` and `blog.gooddefault.com` 301 to the apex; apex is
-  served through the Cloudflare proxy so GitHub "Enforce HTTPS" is unavailable
-  (`http://` 200s without redirect) — DNS-level, not a repo bug.
+- `www.gooddefault.com` and `blog.gooddefault.com` 301 to the apex, and
+  `http://gooddefault.com` 301s to `https://gooddefault.com` (Cloudflare
+  Always Use HTTPS is enabled on the zone — the apex does not serve a plain
+  200 over `http://`, unlike some other Cloudflare-proxied domains in the
+  org). Don't treat the redirect as a defect to "fix".
 - `og:image` is a compressed jpg (`assets/gooddefault.jpg` via `params.images`)
   — keep images optimized.
 - The link check (`scripts/check-internal-links.py`) gates the build; fix

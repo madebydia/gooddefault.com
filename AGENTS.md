@@ -46,4 +46,6 @@ static when built.
   refreshes the sitemap automatically.
 - Tailwind via `cdn.tailwindcss.com` (console warning only). og image is
   `assets/gooddefault.jpg` (compressed jpg — keep it small).
-- Apex is Cloudflare-proxied: no HTTP→HTTPS redirect at Pages level. Known.
+- Apex is Cloudflare-proxied. Cloudflare Always Use HTTPS is on, so
+  `http://gooddefault.com` 301s to `https://gooddefault.com` — known and
+  intended, not a defect to fix.
