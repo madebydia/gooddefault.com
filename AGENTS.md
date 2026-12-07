@@ -1,0 +1,49 @@
+# AGENTS.md — orientation for agents working in this repo
+
+Good Default ([gooddefault.com](https://gooddefault.com)) is a Hugo site: a
+searchable catalog of better household defaults and safer swaps, plus article
+guides migrated from a former Substack (`/p/...` slugs preserved). Fully
+static when built.
+
+## Build / test / deploy
+
+- Hugo Extended **0.163.0** (pinned in `.github/workflows/pages.yml`), Python 3
+  for the helper scripts.
+- Build + check before pushing:
+  ```sh
+  python3 scripts/sync-catalog-resources.py
+  hugo --cleanDestinationDir --minify
+  CHECK_ROOT=public python3 scripts/check-internal-links.py
+  ```
+- Deploy: push to `main` → Actions syncs catalog resources, builds
+  (`hugo --cleanDestinationDir --minify`), runs the link check, and uploads
+  `public/` to GitHub Pages (artifact-style). A separate workflow
+  (`link-check.yml`) re-checks links on a schedule.
+- Custom domain via `static/CNAME`; `www.` and `blog.` 301 to the apex.
+
+## Directory map
+
+- `content/p/` — articles at former Substack slugs.
+- `content/catalog/`, `content/compare/` — catalog and comparison pages.
+- `data/products.csv`, `data/pfas-free-products.csv` — catalog seed data;
+  `data/product-images.json` maps rows to images in `assets/products/`.
+- `scripts/sync-catalog-resources.py` — mirrors catalog data into
+  `assets/catalog/` for templates (runs in CI before build).
+- `scripts/check-internal-links.py` — checks links, anchors, assets, product
+  images in the generated output.
+- `layouts/` — templates incl. robots + 404; `static/llms.txt` — machine
+  summary; `static/CNAME` — domain; `dark-mode.css`, `styles.css`,
+  `scripts/` (site JS) — frontend.
+
+## Conventions and gotchas
+
+- The catalog renders client-side from the CSVs + JSON — product names are not
+  in served HTML (accepted SEO tradeoff). Edit data in `data/`, not templates.
+- Affiliate links: `rel="noopener sponsored"` is added by a render-link hook in
+  `layouts/`; affiliate posts must include the disclosure shortcode. No
+  sponsored catalog placements, ever (that's a stated site promise).
+- `enableGitInfo` drives sitemap `lastmod`; a rebuild after content commits
+  refreshes the sitemap automatically.
+- Tailwind via `cdn.tailwindcss.com` (console warning only). og image is
+  `assets/gooddefault.jpg` (compressed jpg — keep it small).
+- Apex is Cloudflare-proxied: no HTTP→HTTPS redirect at Pages level. Known.
