@@ -18,6 +18,30 @@ This repo is the continuation of the older household product catalog project, wi
 - `scripts/sync-catalog-resources.py` mirrors catalog data into `assets/catalog/` for Hugo templates that render product picks.
 - `scripts/check-internal-links.py` checks generated links, anchors, assets, and product-image references.
 
+## Conventions and gotchas
+
+- **Affiliate links**: Amazon links get `rel="noopener sponsored"` automatically
+  via a Hugo render-link hook in `layouts/` (plus product cards in
+  `single.html`); every post with affiliate links also carries the affiliate
+  disclosure shortcode. Keep both when adding posts or templates. There are no
+  sponsored placements in the catalog itself.
+- **Catalog is JS-rendered**: the product catalog renders client-side from
+  `/data/*.csv` + `product-images.json`; product names are not in the served
+  HTML (known SEO tradeoff). Catalog data lives in `data/`, not `content/`.
+- `enableGitInfo` is on, so sitemap `lastmod` comes from git dates — sitemap
+  freshness follows commits, not content dates.
+- Tailwind loads from `cdn.tailwindcss.com` (console warning only); dark mode
+  via `dark-mode.css` + `prefers-color-scheme`.
+- `www.gooddefault.com` and `blog.gooddefault.com` 301 to the apex, and
+  `http://gooddefault.com` 301s to `https://gooddefault.com` (Cloudflare
+  Always Use HTTPS is enabled on the zone — the apex does not serve a plain
+  200 over `http://`, unlike some other Cloudflare-proxied domains in the
+  org). Don't treat the redirect as a defect to "fix".
+- `og:image` is a compressed jpg (`assets/gooddefault.jpg` via `params.images`)
+  — keep images optimized.
+- The link check (`scripts/check-internal-links.py`) gates the build; fix
+  broken links/anchors/images before pushing.
+
 ## Domains
 
 - `gooddefault.com`: this static apex site.
