@@ -70,7 +70,7 @@ Instead of aiming for perfection, I’m aiming for a home that supports my famil
 
 ### 🍼 Baby & Kid Items:
 
-- Replace plastic baby bottles with a [Mason Bottle nipple top](https://www.amazon.com/dp/B01DYYHZX8?tag=gooddefault-20). Compatible with any [regular-mouth Mason jar](https://www.amazon.com/dp/B07MZ8N18K?tag=gooddefault-20), these Made in USA nipple tops are medical-grade silicone and easy to clean. Part of a modular system that grows with your kid:
+- Replace plastic baby bottles with a [Mason Bottle nipple top](https://www.amazon.com/dp/B01DYYHZX8?tag=gooddefault-20). Compatible with any [regular-mouth Mason jar](https://www.amazon.com/dp/B00B80TK2K?tag=gooddefault-20), these Made in USA nipple tops are medical-grade silicone and easy to clean. Part of a modular system that grows with your kid:
 - [Elk and Friends 10 oz stainless steel mason jars](https://www.amazon.com/dp/B0914R683L?tag=gooddefault-20) for older kids. The four-pack includes straw lids and storage lids.
 - Stainless steel bento boxes or [divided trays](https://ahimsahome.com/collections/plates) make great kid plates. They’re shatterproof, and a matching lid makes storing leftovers easy.
 - This [stainless steel utensil set for babies and toddlers](https://www.amazon.com/dp/B0CKRVYZKV?tag=gooddefault-20) is Made in USA and includes a feeder spoon (for you to spoon feed) and self-feeding spoon and fork, for when baby is ready to try it on their own!

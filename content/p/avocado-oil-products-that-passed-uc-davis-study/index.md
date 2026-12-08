@@ -81,7 +81,7 @@ The researchers ran the same type of analysis on 20 processed-food samples label
 
 These olive oil products passed in both tested lots:
 
-- [Lay's Baked BBQ Flavored Potato Crisps Made with Olive Oil](https://www.amazon.com/dp/B00R0OCD8G?tag=gooddefault-20)
+- Lay's Baked BBQ Flavored Potato Crisps Made with Olive Oil
 - [Trader Joe's Kettle Cooked Olive Oil Potato Chips](https://www.amazon.com/dp/B0071II646?tag=gooddefault-20)
 - [Torres Extra Virgin Olive Oil Potato Chips](https://www.amazon.com/dp/B0G2T92MRY?tag=gooddefault-20)
 - [Graza Extra Virgin Olive Oil Potato Chips](https://www.amazon.com/s?k=Graza+Extra+Virgin+Olive+Oil+Potato+Chips&tag=gooddefault-20)
