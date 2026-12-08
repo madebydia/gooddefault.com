@@ -20,7 +20,7 @@ Got a pantry full of plastic? Making the healthy swap to glass might be more aff
 
 ## Mason Jar: The Low-Cost Everyday Workhorse
 
-If there’s a poster child for glass food storage, it’s the classic [Mason Jar](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20). They can be easily bought online for less than a dollar a jar, or if you’re willing to do a little hunting, at local stores for less than that. Here are some ways to use them to quit plastic:
+If there’s a poster child for glass food storage, it’s the classic [Mason Jar](https://www.amazon.com/dp/B07MZ8N18K?tag=gooddefault-20). They can be bought online, or, if you’re willing to do a little hunting, at local stores for less than a dollar a jar. Here are some ways to use them to quit plastic:
 
 ### Leftovers and Meal Prep
 
@@ -39,7 +39,7 @@ If there’s a poster child for glass food storage, it’s the classic [Mason Ja
 
 ### Pantry Storage
 
-- **Dry Goods:** For items like coffee, salt, or spices, [Mason Jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20) keep everything visible, organized, and airtight.
+- **Dry Goods:** For items like coffee, salt, or spices, [Mason Jars](https://www.amazon.com/dp/B07MZ8N18K?tag=gooddefault-20) keep everything visible, organized, and airtight.
 
 I love these [one-piece stainless steel lids](https://www.amazon.com/dp/B000FKGGZ8?tag=gooddefault-20) for everything–from storing pantry goods to refrigerating leftovers to freezing baby food.
 
@@ -81,7 +81,7 @@ The benefits of going plastic-free start at the grocery store. When you opt for 
 
 ## Your Glass Storage Action Plan
 
-With [Mason Jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20) (new or repurposed) and foods already sold in glass, you eliminate hidden plastics, preserve flavor, and you can build a low or no-cost, non-toxic food storage system that grows organically alongside your grocery routine. Plus, glass reinforces a real-food kitchen: no off-flavors, no warping, no toxic leaching.
+With [Mason Jars](https://www.amazon.com/dp/B07MZ8N18K?tag=gooddefault-20) (new or repurposed) and foods already sold in glass, you eliminate hidden plastics, preserve flavor, and you can build a low or no-cost, non-toxic food storage system that grows organically alongside your grocery routine. Plus, glass reinforces a real-food kitchen: no off-flavors, no warping, no toxic leaching.
 
 Here are a few suggested steps for making this your reality:
 
