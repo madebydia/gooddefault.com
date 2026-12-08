@@ -413,12 +413,6 @@
     "src": "assets/products/fridge-365-whole-foods-butter-salted-organic-user-20260613.png",
     "width": 1050
   },
-  "fridge|butter, salted, organic|horizon organic": {
-    "height": 1080,
-    "source": "user-supplied:2026-06-13",
-    "src": "assets/products/fridge-horizon-organic-butter-salted-organic-user-20260613.png",
-    "width": 1208
-  },
   "home|furniture|ikea": {
     "height": 506,
     "source": "https://www.ikea.com/ext/ingkadam/m/13ed3dbdf555ed0b/original/PH199578.jpg?f=xl",
@@ -713,12 +707,6 @@
     "src": "assets/products/personal-care-dr-tung-s-smart-floss-and-activated-charcoal-floss-ed10bdb7.jpg",
     "width": 2000
   },
-  "personal care|squalane + ectoin overnight rescue face cream|biossance": {
-    "height": 342,
-    "source": "https://m.media-amazon.com/images/I/41JCsMIMtTL._SX342_SY445_QL70_FMwebp_.jpg",
-    "src": "assets/products/personal-care-biossance-squalane-ectoin-overnight-rescue-face-cream-15fefc13.jpg",
-    "width": 342
-  },
   "personal care|squalane + omega repair cream|biossance": {
     "height": 228,
     "source": "https://m.media-amazon.com/images/I/31ksor2-61L._SX342_SY445_QL70_ML2_.jpg",
@@ -916,12 +904,6 @@
     "source": "user-supplied:2026-06-13",
     "src": "assets/products/tableware-liberty-tabletop-stainless-steel-flatware-user-20260613.png",
     "width": 1437
-  },
-  "tableware|stainless steel mason jar straw cup / sippy cup for kids|mason bottle": {
-    "height": 1500,
-    "source": "user-supplied:2026-06-13",
-    "src": "assets/products/tableware-mason-bottle-stainless-steel-mason-jar-straw-cup-user-20260613.png",
-    "width": 1500
   },
   "tableware|stainless steel plates and bowls|snow peak": {
     "height": 542,

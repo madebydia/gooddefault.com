@@ -8,7 +8,7 @@ image: "stainless-steel-test-cover.jpg"
 
 Not all stainless steel is the same: 300-series generally resists corrosion better, while cheaper 200-series uses less nickel and can leach more heavy metals into your foods as it corrodes.
 
-The [$30 kit I bought](https://amzn.to/4vFsEbC) is a little bottle of liquid that changes color to tell you if your stainless steel is 200-series or 300-series. You wash and dry the item, place one drop on the food contact surface, and wait two minutes to see if there's a color change.
+The [$30 kit I bought](https://www.amazon.com/dp/B0GDRT3FFW?tag=gooddefault-20) is a little bottle of liquid that changes color to tell you if your stainless steel is 200-series or 300-series. You wash and dry the item, place one drop on the food contact surface, and wait two minutes to see if there's a color change.
 
 The colors are easy to read: blue-green means the item should be 304 stainless steel (a pass). Pink, orange, or copper means it probably is not food-safe (a fail). When most product labels just say "stainless steel," a $30 test buys a lot of peace of mind.
 
@@ -48,16 +48,16 @@ The pie plate was the most useful purchasing lesson. "Stainless steel" is market
 
 ### No color change
 
-- [U Konserve toddler plate / container](https://amzn.to/4hdR9sK)
-- [Liberty Tabletop flatware](https://amzn.to/4lKqXWF) and [Kleynimals baby utensils](https://amzn.to/3YfamQD)
-- [Ahimsa toddler cups](https://amzn.to/44HGAXv)
-- [Yeti mug](https://amzn.to/43z9xV5), made in China
+- [U Konserve toddler plate / container](https://www.amazon.com/dp/B0DCLXMFXJ?tag=gooddefault-20)
+- [Liberty Tabletop flatware](https://www.amazon.com/s?k=liberty+tabletop+flatware+annapolis&tag=gooddefault-20) and [Kleynimals baby utensils](https://www.amazon.com/dp/B0CKRVYZKV?tag=gooddefault-20)
+- [Ahimsa toddler cups](https://www.amazon.com/dp/B0CBW6241N?tag=gooddefault-20)
+- [Yeti mug](https://www.amazon.com/dp/B0CMJPYCZD?tag=gooddefault-20), made in China
 
 ### No color change, but a faint shadow remained
 
-- [Hydro Flask mugs](https://amzn.to/4abxhTc)
-- [U Konserve stainless food storage containers](https://amzn.to/3ZzYuJt)
-- [Yeti tumbler](https://amzn.to/43z9xV5), made in Malaysia
+- [Hydro Flask mugs](https://www.amazon.com/s?k=Hydro+Flask&tag=gooddefault-20)
+- [U Konserve stainless food storage containers](https://www.amazon.com/dp/B0DBSMHP3B?tag=gooddefault-20)
+- [Yeti tumbler](https://www.amazon.com/dp/B0CMJPYCZD?tag=gooddefault-20), made in Malaysia
 
 The shadow spot could indicate a thinner passive layer or a different factory process. The defensible observation is that the test didn't fail, but the finish retained a visible mark.
 
@@ -82,7 +82,7 @@ This process also taught me that a documented 304 replacement is not always easy
 
 ## Bottom Line
 
-The [$30 Wotermly test kit](https://amzn.to/4vFsEbC) has a permanent place in my kitchen toolkit. It prevented me from continued use of lower-grade stainless steel that may have leached heavy metals into my family's food.
+The [$30 Wotermly test kit](https://www.amazon.com/dp/B0GDRT3FFW?tag=gooddefault-20) has a permanent place in my kitchen toolkit. It prevented me from continued use of lower-grade stainless steel that may have leached heavy metals into my family's food.
 
 The best default is a chain of evidence: a material claim specific to the product; current manufacturer documentation; and failing those, a sanity-check screening test. For $30, it buys a lot of peace of mind.
 

@@ -59,30 +59,30 @@ Instead of aiming for perfection, I’m aiming for a home that supports my famil
 
 ### 🥛 Tableware:
 
-- [Glass Ball Mason jars](https://amzn.to/4kcM2I7). These wide-mouth ones make excellent drinking glasses, and [matching stainless steel lids](https://amzn.to/3F9d04a) make storing leftovers easy.
-- Insulated stainless steel mugs like [this one from Yeti](https://amzn.to/43z9xV5). I replaced the plastic straw with this [made-in-USA stainless steel straw](https://amzn.to/4vg2E7j).
-- These [Made in USA 18/10 stainless steel flatware sets](https://amzn.to/4lKqXWF) will last generations. The American Industrial design has a beautiful matte finish that doesn’t show fingerprints or scratches.
+- [Glass Ball Mason jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20). These wide-mouth ones make excellent drinking glasses, and [matching stainless steel lids](https://www.amazon.com/dp/B000FKGGZ8?tag=gooddefault-20) make storing leftovers easy.
+- Insulated stainless steel mugs like [this one from Yeti](https://www.amazon.com/dp/B0CMJPYCZD?tag=gooddefault-20). I replaced the plastic straw with this [made-in-USA stainless steel straw](https://www.amazon.com/dp/B0FWZ2BRW8?tag=gooddefault-20).
+- These [Made in USA 18/10 stainless steel flatware sets](https://www.amazon.com/s?k=liberty+tabletop+flatware+annapolis&tag=gooddefault-20) will last generations. The American Industrial design has a beautiful matte finish that doesn’t show fingerprints or scratches.
 
 ### 🥣 Food Storage:
 
-- Glass containers. You can repurpose glass jars from pickles and pasta sauce for a no-cost storage option, or invest in a set of oven-and-microwave-safe glass containers. My favorites are the [Rubbermaid Brilliance Glass Food Storage Containers](https://www.amazon.com/Rubbermaid-Brilliance-Storage-Containers-Pieces/dp/B08BR9HBZ3) because the lids are interchangeable between all sizes. The lids are made from StainShield™ (Tritan™) plastic, which is free of bisphenols, phthalates, and PFAS. (I still don’t let my food touch them though.)
-- Microwave-safe steel? Yes! For taking lunch to go, I love this [microwaveable stainless steel lunch box](https://www.amazon.com/BLACK-BLUM-Microwavable-Stainless-Steel/dp/B0BYPF5TV8).
+- Glass containers. You can repurpose glass jars from pickles and pasta sauce for a no-cost storage option, or invest in a set of oven-and-microwave-safe glass containers. My favorites are the [Rubbermaid Brilliance Glass Food Storage Containers](https://www.amazon.com/dp/B08BR9HBZ3?tag=gooddefault-20) because the lids are interchangeable between all sizes. The lids are made from StainShield™ (Tritan™) plastic, which is free of bisphenols, phthalates, and PFAS. (I still don’t let my food touch them though.)
+- Microwave-safe steel? Yes! For taking lunch to go, I love this [microwaveable stainless steel lunch box](https://www.amazon.com/dp/B0BYPF5TV8?tag=gooddefault-20).
 
 ### 🍼 Baby & Kid Items:
 
-- Replace plastic baby bottles with a [Mason Bottle nipple top](https://amzn.to/43FD5QV). Compatible with any [Regular Mouth Mason jar](https://amzn.to/4kcM2I7), these Made in USA nipple tops are medical-grade silicone and easy to clean. Part of a modular system that grows with your kid:
-- [Mason Bottle straw top cups](https://amzn.to/4jWYCdH) for older kids. These tops are compatible with any stainless steel or [glass mason jars](https://amzn.to/4kcM2I7), and the straws are medical-grade silicone.
+- Replace plastic baby bottles with a [Mason Bottle nipple top](https://www.amazon.com/dp/B01DYYHZX8?tag=gooddefault-20). Compatible with any [Regular Mouth Mason jar](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20), these Made in USA nipple tops are medical-grade silicone and easy to clean. Part of a modular system that grows with your kid:
+- [Elk and Friends 10 oz stainless steel mason jars](https://www.amazon.com/dp/B0914R683L?tag=gooddefault-20) for older kids. The four-pack includes straw lids and storage lids.
 - Stainless steel bento boxes or [divided trays](https://ahimsahome.com/collections/plates) make great kid plates. They’re shatterproof, and a matching lid makes storing leftovers easy.
-- This [stainless steel utensil set for babies and toddlers](https://amzn.to/3YfamQD) is Made in USA and includes a feeder spoon (for you to spoon feed) and self-feeding spoon and fork, for when baby is ready to try it on their own!
+- This [stainless steel utensil set for babies and toddlers](https://www.amazon.com/dp/B0CKRVYZKV?tag=gooddefault-20) is Made in USA and includes a feeder spoon (for you to spoon feed) and self-feeding spoon and fork, for when baby is ready to try it on their own!
 
 ### 🍲 Cookware:
 
 - No plastic in the microwave. Ever. Heating plastic releases hormone-disrupting chemicals into foods, especially when in contact with fatty foods.
-- One of my favorite cooking utensils is this remarkably simple and comfortable Made in USA [stainless steel cook’s spoon](https://amzn.to/446TNdn). My second favorite is this [unusual little server spoon](https://amzn.to/4lTw1b2), also Made in USA, that does as great a job cooking ground meat as it does serving casserole. Options abound for ladles, tongs, and turners too. Just make sure it’s all stainless steel, without aluminum (which can’t go in the dishwasher) or plastic handles.
+- One of my favorite cooking utensils is this remarkably simple and comfortable Made in USA [stainless steel cook’s spoon](https://www.amazon.com/dp/B000JG7OCC?tag=gooddefault-20). My second favorite is this [unusual little server spoon](https://www.amazon.com/dp/B000JFLZB4?tag=gooddefault-20), also Made in USA, that does as great a job cooking ground meat as it does serving casserole. Options abound for ladles, tongs, and turners too. Just make sure it’s all stainless steel, without aluminum (which can’t go in the dishwasher) or plastic handles.
 - When you need a gentler touch, wood cooking utensils are an excellent alternative to steel. Make sure they’re uncoated (no varnish or paint that could get in your food) and treat them weekly with grass-fed beef tallow or beeswax. This quirky but surprisingly useful [cowboy spatula](https://cowboyspatula.com/collections/frontpage) is Made in USA (Texas, of course) from mesquite or pecan wood.
 - For ease of use and cleanup, I swear by stainless steel cookware. [Heritage x Eater stainless steel cookware](https://www.heritagesteel.us/collections/eater-series) is Made in USA and will last you generations. You can transition to these heirloom pieces over time, starting with your most-used pot or pan.
-- If you need nonstick cookware, the [Titanium Pro line from Our Place](https://amzn.to/4dwlPBL) is a very impressive no-coating invention! Its nonstick properties come from the pattern impressed into the titanium interior and work very well without any PFAS or Teflon. The largest 12.5” fry pan will handle everything from a family-size batch of eggs to weeknight dinners for a crowd.
-- When it comes to baking, I love [glass bakeware like this surprisingly inexpensive 10-piece Made in USA set from Anchor Hocking](https://amzn.to/3YjWWTp).
+- If you need nonstick cookware, the [Titanium Pro line from Our Place](https://www.amazon.com/dp/B0HK15CLV1?tag=gooddefault-20) is a very impressive no-coating invention! Its nonstick properties come from the pattern impressed into the titanium interior and work very well without any PFAS or Teflon. The largest 12.5” fry pan will handle everything from a family-size batch of eggs to weeknight dinners for a crowd.
+- When it comes to baking, I love [glass bakeware like this surprisingly inexpensive 15-piece Made in USA set from Anchor Hocking](https://www.amazon.com/dp/B000J6BZDQ?tag=gooddefault-20).
 
 ## A Gentle Reminder: It’s OK to Transition Slowly
 
@@ -90,10 +90,10 @@ You don’t have to throw everything away today. Instead, transition at a speed 
 
 Start with the things that touch heat or fat. Those accelerate leaching and are worth prioritizing:
 
-- Microwave containers → [Glass containers](https://www.amazon.com/Rubbermaid-Brilliance-Storage-Containers-Pieces/dp/B08BR9HBZ3)
-- Coffee cups with plastic lids → Stainless steel or [glass Mason jars](https://amzn.to/4kcM2I7)
+- Microwave containers → [Glass containers](https://www.amazon.com/dp/B08BR9HBZ3?tag=gooddefault-20)
+- Coffee cups with plastic lids → Stainless steel or [glass Mason jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20)
 - Non-stick (Teflon or PFAS-coated) pans → [Stainless steel pan](https://www.heritagesteel.us/collections/eater-series)
-- Plastic baby bottles or sippy cups → Stainless steel or glass jar with a [Mason Bottle straw](https://amzn.to/4jWYCdH) or [nipple top](https://amzn.to/43FD5QV)
+- Plastic baby bottles or sippy cups → [Elk and Friends 10 oz stainless steel mason jars](https://www.amazon.com/dp/B0914R683L?tag=gooddefault-20) or a glass jar with a Mason Bottle [nipple top](https://www.amazon.com/dp/B01DYYHZX8?tag=gooddefault-20)
 
 ## If You Take One Thing Away From This Post...
 

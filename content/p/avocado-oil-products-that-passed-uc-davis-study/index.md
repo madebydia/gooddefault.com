@@ -24,7 +24,7 @@ Of the 54 samples, **48 did not match authentic avocado oil.** Only six did. UC 
 
 But the most useful part is not the shocking percentage. It is the very short list of products that performed well.
 
-> **The strongest avocado oil results:** [Grove AvoYeah! Mayo Sauce](https://amzn.to/4weBLAb) and [Grove AvoYeah! Garlic Aioli](https://amzn.to/4g0kmFv). All tested lots of both products matched authentic avocado oil. No avocado oil chips or salad dressing passed in both lots. Prefer olive oil? [Graza "Original" Mayo](https://amzn.to/4hYXZTd) and [Graza "Fancy" Mayo](https://amzn.to/4wSPOwA) also passed both lots. [See every olive oil product that passed twice](#olive-oil-products-did-much-better).
+> **The strongest avocado oil results:** [Grove AvoYeah! Mayo Sauce](https://www.amazon.com/s?k=Grove+AvoYeah+Mayo+Sauce&tag=gooddefault-20) and [Grove AvoYeah! Garlic Aioli](https://www.amazon.com/dp/B0H3J7F622?tag=gooddefault-20). All tested lots of both products matched authentic avocado oil. No avocado oil chips or salad dressing passed in both lots. Prefer olive oil? [Graza "Original" Mayo](https://www.amazon.com/dp/B0FZM4F1B3?tag=gooddefault-20) and [Graza "Fancy" Mayo](https://www.amazon.com/dp/B0FZM7R3BT?tag=gooddefault-20) also passed both lots. [See every olive oil product that passed twice](#olive-oil-products-did-much-better).
 
 {{< affiliate-notice >}}
 If you choose to make a purchase through some of the links on this page, I may receive a small thank-you commission as an Amazon affiliate—at no cost to you! Thank you for your support!
@@ -32,13 +32,13 @@ If you choose to make a purchase through some of the links on this page, I may r
 
 ## The Two Avocado Oil Products That Passed Both Lots
 
-### [Grove AvoYeah! Mayo Sauce](https://amzn.to/4weBLAb)
+### [Grove AvoYeah! Mayo Sauce](https://www.amazon.com/s?k=Grove+AvoYeah+Mayo+Sauce&tag=gooddefault-20)
 
-Researchers tested two different lots of [Grove AvoYeah! Mayo Sauce](https://amzn.to/4weBLAb). The oil extracted from **both** matched the fatty-acid and sterol ranges expected for authentic avocado oil.
+Researchers tested two different lots of [Grove AvoYeah! Mayo Sauce](https://www.amazon.com/s?k=Grove+AvoYeah+Mayo+Sauce&tag=gooddefault-20). The oil extracted from **both** matched the fatty-acid and sterol ranges expected for authentic avocado oil.
 
-### [Grove AvoYeah! Garlic Aioli](https://amzn.to/4g0kmFv)
+### [Grove AvoYeah! Garlic Aioli](https://www.amazon.com/dp/B0H3J7F622?tag=gooddefault-20)
 
-Both tested lots of [Grove AvoYeah! Garlic Aioli](https://amzn.to/4g0kmFv) also matched authentic avocado oil.
+Both tested lots of [Grove AvoYeah! Garlic Aioli](https://www.amazon.com/dp/B0H3J7F622?tag=gooddefault-20) also matched authentic avocado oil.
 
 These were the only avocado oil products in the study to pass twice. That makes them the most reassuring picks from this particular test, although the results still apply only to the lots purchased by the researchers. Grove is a New Zealand brand, and U.S. availability appears limited.
 
@@ -46,8 +46,8 @@ These were the only avocado oil products in the study to pass twice. That makes 
 
 The study's olive oil comparison included two Graza mayos, and both tested lots of each product matched authentic olive oil:
 
-- [Graza "Original" Mayo](https://amzn.to/4hYXZTd), made with olive pomace oil and extra-virgin olive oil
-- [Graza "Fancy" Mayo](https://amzn.to/4wSPOwA), made with extra-virgin olive oil
+- [Graza "Original" Mayo](https://www.amazon.com/dp/B0FZM4F1B3?tag=gooddefault-20), made with olive pomace oil and extra-virgin olive oil
+- [Graza "Fancy" Mayo](https://www.amazon.com/dp/B0FZM7R3BT?tag=gooddefault-20), made with extra-virgin olive oil
 
 These are the clearest mayonnaise alternatives if Grove is difficult to find in the United States. They were part of a [much stronger set of olive oil results](#olive-oil-products-did-much-better), with 19 of 20 olive oil samples matching the oil named on the label.
 
@@ -81,15 +81,15 @@ The researchers ran the same type of analysis on 20 processed-food samples label
 
 These olive oil products passed in both tested lots:
 
-- [Lay's Baked BBQ Flavored Potato Crisps Made with Olive Oil](https://amzn.to/45VIswc)
-- [Trader Joe's Kettle Cooked Olive Oil Potato Chips](https://amzn.to/4xobIro)
-- [Torres Extra Virgin Olive Oil Potato Chips](https://amzn.to/4xxJN8t)
-- [Graza Extra Virgin Olive Oil Potato Chips](https://www.amazon.com/s?k=Graza+Extra+Virgin+Olive+Oil+Potato+Chips)
-- [Bella Sun Luci Sonoma Vinaigrette Made with 100% Olive Oil](https://amzn.to/4wTTVIO)
-- [Bragg Organic Vinaigrette Dressing Made with 100% Extra Virgin Olive Oil](https://www.amazon.com/s?k=Bragg+Organic+Vinaigrette+Dressing+Extra+Virgin+Olive+Oil)
-- [California Olive Ranch Balsamic Vinaigrette Dressing Made with Extra Virgin Olive Oil](https://amzn.to/4cu5xd6)
-- [Graza "Original" Mayo made with olive pomace oil and extra-virgin olive oil](https://amzn.to/4hYXZTd)
-- [Graza "Fancy" Mayo made with extra-virgin olive oil](https://amzn.to/4wSPOwA)
+- [Lay's Baked BBQ Flavored Potato Crisps Made with Olive Oil](https://www.amazon.com/dp/B0H4YNQ4M4?tag=gooddefault-20)
+- [Trader Joe's Kettle Cooked Olive Oil Potato Chips](https://www.amazon.com/dp/B0071II646?tag=gooddefault-20)
+- [Torres Extra Virgin Olive Oil Potato Chips](https://www.amazon.com/dp/B0G2T92MRY?tag=gooddefault-20)
+- [Graza Extra Virgin Olive Oil Potato Chips](https://www.amazon.com/s?k=Graza+Extra+Virgin+Olive+Oil+Potato+Chips&tag=gooddefault-20)
+- [Bella Sun Luci Sonoma Vinaigrette Made with 100% Olive Oil](https://www.amazon.com/dp/B0B57K5N4Q?tag=gooddefault-20)
+- [Bragg Organic Vinaigrette Dressing Made with 100% Extra Virgin Olive Oil](https://www.amazon.com/s?k=Bragg+Organic+Vinaigrette+Dressing+Extra+Virgin+Olive+Oil&tag=gooddefault-20)
+- [California Olive Ranch Balsamic Vinaigrette Dressing Made with Extra Virgin Olive Oil](https://www.amazon.com/dp/B09LB6W1CT?tag=gooddefault-20)
+- [Graza "Original" Mayo made with olive pomace oil and extra-virgin olive oil](https://www.amazon.com/dp/B0FZM4F1B3?tag=gooddefault-20)
+- [Graza "Fancy" Mayo made with extra-virgin olive oil](https://www.amazon.com/dp/B0FZM7R3BT?tag=gooddefault-20)
 
 Boulder Canyon Olive Oil Classic Sea Salt Kettle Style Potato Chips had a mixed result: one lot matched and one did not.
 

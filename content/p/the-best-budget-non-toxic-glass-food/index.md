@@ -20,7 +20,7 @@ Got a pantry full of plastic? Making the healthy swap to glass might be more aff
 
 ## Mason Jar: The Low-Cost Everyday Workhorse
 
-If there’s a poster child for glass food storage, it’s the classic [Mason Jar](https://amzn.to/4kcM2I7). They can be easily bought online for less than a dollar a jar, or if you’re willing to do a little hunting, at local stores for less than that. Here are some ways to use them to quit plastic:
+If there’s a poster child for glass food storage, it’s the classic [Mason Jar](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20). They can be easily bought online for less than a dollar a jar, or if you’re willing to do a little hunting, at local stores for less than that. Here are some ways to use them to quit plastic:
 
 ### Leftovers and Meal Prep
 
@@ -30,18 +30,18 @@ If there’s a poster child for glass food storage, it’s the classic [Mason Ja
 ### Baby Food & Toddler Drinks
 
 - **Meat Purees:** When I started making pureed salmon and beef for my then six-month-old, I used the 4 oz jelly jars to store and feed. Baby gets a great view of his food and no plastic leaching into it.
-- **[Mason Bottle Straw Tops](https://amzn.to/45IGUa4):** This platinum medical-grade silicone straw top is a staple in our house. I put it on an 8 oz regular mouth jar (which hasn’t broken yet, despite being dropped from table height–twice! But if you don’t want to give your toddler glass, they also have a [stainless steel jar](https://amzn.to/4jWYCdH)).
+- **[Mason Bottle Straw Tops](https://www.amazon.com/dp/B07BLGSMHC?tag=gooddefault-20):** This platinum medical-grade silicone straw top is a staple in our house. I put it on an 8 oz regular mouth jar (which hasn’t broken yet, despite being dropped from table height–twice!). If you don’t want to give your toddler glass, [Elk and Friends 10 oz stainless steel mason jars](https://www.amazon.com/dp/B0914R683L?tag=gooddefault-20) come as a four-pack with straw lids.
 
 ### Beverages & Hydration
 
-- **Water, Iced Coffee, Broth Sippers:** Use a lid with a straw hole on a wide-mouth pint, quart jar, or [stackable drinking glass](https://amzn.to/45rb6GC) for splash-proof hydration. Skip plastic completely with a [Made in USA stainless steel straw](https://amzn.to/4vg2E7j).
+- **Water, Iced Coffee, Broth Sippers:** Use a lid with a straw hole on a wide-mouth pint, quart jar, or [stackable drinking glass](https://www.amazon.com/dp/B0DJC1C3ZC?tag=gooddefault-20) for splash-proof hydration. Skip plastic completely with a [Made in USA stainless steel straw](https://www.amazon.com/dp/B0FWZ2BRW8?tag=gooddefault-20).
 - **Infused Water:** Drop in a sprig of rosemary or a few berries into a half-gallon (64 oz) jar, fill with water, and let it steep in the fridge. No plastic floating around.
 
 ### Pantry Storage
 
-- **Dry Goods:** For items like coffee, salt, or spices, [Mason Jars](https://amzn.to/4kcM2I7) keep everything visible, organized, and airtight.
+- **Dry Goods:** For items like coffee, salt, or spices, [Mason Jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20) keep everything visible, organized, and airtight.
 
-I love these [one-piece stainless steel lids](https://amzn.to/3F9d04a) for everything–from storing pantry goods to refrigerating leftovers to freezing baby food.
+I love these [one-piece stainless steel lids](https://www.amazon.com/dp/B000FKGGZ8?tag=gooddefault-20) for everything–from storing pantry goods to refrigerating leftovers to freezing baby food.
 
 ## Repurposed Jars: A Zero-Cost Solution
 
@@ -81,7 +81,7 @@ The benefits of going plastic-free start at the grocery store. When you opt for 
 
 ## Your Glass Storage Action Plan
 
-With [Mason Jars](https://amzn.to/4kcM2I7) (new or repurposed) and foods already sold in glass, you eliminate hidden plastics, preserve flavor, and you can build a low or no-cost, non-toxic food storage system that grows organically alongside your grocery routine. Plus, glass reinforces a real-food kitchen: no off-flavors, no warping, no toxic leaching.
+With [Mason Jars](https://www.amazon.com/dp/B07MZF9J2G?tag=gooddefault-20) (new or repurposed) and foods already sold in glass, you eliminate hidden plastics, preserve flavor, and you can build a low or no-cost, non-toxic food storage system that grows organically alongside your grocery routine. Plus, glass reinforces a real-food kitchen: no off-flavors, no warping, no toxic leaching.
 
 Here are a few suggested steps for making this your reality:
 
