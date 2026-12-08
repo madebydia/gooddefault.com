@@ -7,7 +7,7 @@ tags:
   - avocado oil
   - food labels
   - product testing
-image: "avocado-oil-study-cover.png"
+image: "avocado-oil-study-cover.jpg"
 draft: false
 picks:
   - "Pantry|AvoYeah! Mayo Sauce|Grove"

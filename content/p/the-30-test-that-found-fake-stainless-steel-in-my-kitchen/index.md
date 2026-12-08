@@ -3,7 +3,7 @@ title: "The $30 Stainless Steel Test: What the Numbers Really Mean"
 date: 2026-08-15
 draft: false
 description: "A consumer spot test for 200/300 series stainless steel found mixing bowls, a pie plate, and steak knives that may have been leaching heavy metals into our food. Here is what the colors mean."
-image: "stainless-steel-test-cover.png"
+image: "stainless-steel-test-cover.jpg"
 ---
 
 Not all stainless steel is the same: 300-series generally resists corrosion better, while cheaper 200-series uses less nickel and can leach more heavy metals into your foods as it corrodes.
