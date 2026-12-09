@@ -52,7 +52,7 @@ static when built.
 
 ## Sitekeeper handoff notes (2026-12-09)
 
-- Every affiliate link in the repo carries tag=gooddefault-20 (112 occurrences,
+- Every affiliate link in the repo carries tag=gooddefault-20 (~167 occurrences across 156 lines, 48 of them in content/*.md,
   spot-verified live 2026-12-09); the render-link hook adds rel="noopener sponsored"
   automatically, so never hardcode rel on Amazon links.
 - The old og banner PNG (assets/gooddefault.png, 2.4MB) was removed 2026-12-07 because
