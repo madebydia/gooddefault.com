@@ -9,6 +9,10 @@
     <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}Good Default posts and guides for safer swaps, better household defaults, and practical product research.{{ end }}">
     <meta property="og:type" content="website">
     <meta property="og:image" content="/assets/gooddefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ .Title }} | Good Default">
+    <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}Good Default posts and guides for safer swaps, better household defaults, and practical product research.{{ end }}">
+    <meta name="twitter:image" content="/assets/gooddefault.jpg">
     <link rel="canonical" href="{{ .Permalink }}">
     <link rel="icon" href="/assets/good-default-logo.png">
     <link rel="stylesheet" href="/dark-mode.css?v=20260703-contrast2">
@@ -157,10 +161,10 @@
             id="post-search"
             type="search"
             placeholder="Search for ingredients, products, or rooms..."
-            class="w-full bg-stone-100 stark-border-thick px-6 md:px-8 py-5 md:py-6 pr-20 text-xl md:text-2xl font-medium focus:outline-none focus:ring-4 focus:ring-stone-200 transition-all rounded-sm placeholder:text-stone-400"
+            class="w-full bg-stone-100 stark-border-thick px-6 md:px-8 py-5 md:py-6 pr-20 text-xl md:text-2xl font-medium focus:outline-none focus:ring-4 focus:ring-stone-200 transition-all rounded-sm placeholder:text-stone-600"
             autocomplete="off"
           >
-          <div class="absolute right-6 top-1/2 -translate-y-1/2 text-stone-400 group-focus-within:text-stone-900 transition-colors" aria-hidden="true">
+          <div class="absolute right-6 top-1/2 -translate-y-1/2 text-stone-600 group-focus-within:text-stone-900 transition-colors" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
           </div>
         </div>
@@ -181,11 +185,12 @@
 
         <div class="asymmetric-grid gap-12">
           {{ range first 1 $posts }}
+            {{ $p := . }}
             {{ $postImage := partial "post-image-src.html" . }}
             <article class="post-card col-span-12 md:col-span-8 group" data-title="{{ .Title | lower }}" data-description="{{ .Description | lower }}" data-category="{{ .Params.category | urlize }}">
               <a href="{{ .RelPermalink }}" class="block no-underline">
                 <div class="relative mb-6 border-[3px] border-stone-900 overflow-hidden aspect-[16/9] bg-stone-100">
-                  {{ with $postImage }}<img src="{{ . }}" alt="" class="w-full h-full object-cover painterly-filter transition-transform duration-700 group-hover:scale-105">{{ end }}
+                  {{ with $postImage }}<img src="{{ . }}" alt="{{ $p.Title }}" class="w-full h-full object-cover painterly-filter transition-transform duration-700 group-hover:scale-105">{{ end }}
                   <div class="absolute top-4 left-4 bg-white border-2 border-stone-900 px-4 py-1 font-bold text-xs uppercase tracking-widest">Latest</div>
                 </div>
                 <div class="max-w-2xl">
@@ -199,11 +204,12 @@
 
           <div class="col-span-12 md:col-span-4 flex flex-col gap-12">
             {{ range first 2 (after 1 $posts) }}
-              {{ $postImage := partial "post-image-src.html" . }}
+              {{ $p := . }}
+            {{ $postImage := partial "post-image-src.html" . }}
               <article class="post-card group" data-title="{{ .Title | lower }}" data-description="{{ .Description | lower }}" data-category="{{ .Params.category | urlize }}">
                 <a href="{{ .RelPermalink }}" class="block no-underline">
                   <div class="relative mb-4 border-[3px] border-stone-900 overflow-hidden aspect-square bg-stone-100">
-                    {{ with $postImage }}<img src="{{ . }}" alt="" class="w-full h-full object-cover painterly-filter transition-transform duration-700 group-hover:scale-105">{{ end }}
+                    {{ with $postImage }}<img src="{{ . }}" alt="{{ $p.Title }}" class="w-full h-full object-cover painterly-filter transition-transform duration-700 group-hover:scale-105">{{ end }}
                   </div>
                   <span class="text-xs font-bold text-stone-500 uppercase tracking-widest mb-2 block">{{ .Params.category }}</span>
                   <h3 class="font-serif font-black text-2xl leading-tight text-stone-900 group-hover:underline decoration-2 underline-offset-2">{{ .Title }}</h3>
@@ -218,13 +224,14 @@
         <h2 class="font-serif font-black text-4xl mb-12 uppercase tracking-tighter">Library of Defaults</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {{ range after 3 $posts }}
+            {{ $p := . }}
             {{ $postImage := partial "post-image-src.html" . }}
             <article class="post-card border-t border-stone-200 pt-6 group" data-title="{{ .Title | lower }}" data-description="{{ .Description | lower }}" data-category="{{ .Params.category | urlize }}">
               <a href="{{ .RelPermalink }}" class="block no-underline">
                 <div class="aspect-[3/4] mb-4 border-2 border-stone-900 overflow-hidden transition-all duration-500 bg-stone-100">
-                  {{ with $postImage }}<img src="{{ . }}" alt="" class="w-full h-full object-cover">{{ end }}
+                  {{ with $postImage }}<img src="{{ . }}" alt="{{ $p.Title }}" class="w-full h-full object-cover">{{ end }}
                 </div>
-                <span class="text-[10px] font-black text-stone-400 uppercase tracking-widest">{{ .Date.Format "Jan 2, 2006" }} / {{ .ReadingTime }} min read</span>
+                <span class="text-[10px] font-black text-stone-600 uppercase tracking-widest">{{ .Date.Format "Jan 2, 2006" }} / {{ .ReadingTime }} min read</span>
                 <h3 class="font-serif font-bold text-xl mt-2 group-hover:text-stone-600 transition-colors">{{ .Title }}</h3>
               </a>
             </article>
@@ -244,20 +251,20 @@
             <h2 class="font-serif font-black text-5xl uppercase tracking-tighter leading-none mb-6">
               Good<br>Default
             </h2>
-            <p class="text-stone-400 text-lg max-w-md mb-8">
+            <p class="text-stone-600 text-lg max-w-md mb-8">
               The searchable catalog of better household defaults. Research-backed, zero sponsored content.
             </p>
           </div>
           <div>
             <h4 class="font-bold uppercase tracking-widest text-sm text-stone-500 mb-6">Directory</h4>
-            <ul class="space-y-4 text-stone-300 font-medium">
+            <ul class="space-y-4 text-stone-500 font-medium">
               <li><a href="/" class="hover:text-white transition-colors">Start Here</a></li>
               <li><a href="/p/" class="hover:text-white transition-colors">Posts</a></li>
             </ul>
           </div>
           <div>
             <h4 class="font-bold uppercase tracking-widest text-sm text-stone-500 mb-6">Tools</h4>
-            <ul class="space-y-4 text-stone-300 font-medium">
+            <ul class="space-y-4 text-stone-500 font-medium">
               <li><a href="/catalog/" class="hover:text-white transition-colors">Catalog</a></li>
               <li><a href="/compare/" class="hover:text-white transition-colors">Compare</a></li>
               <li><a href="/llms.txt" class="hover:text-white transition-colors">LLMs.txt</a></li>

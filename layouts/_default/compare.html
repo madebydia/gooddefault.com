@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Compare Products | Good Default</title>
     <meta name="description" content="Compare similar Good Default catalog items by category, materials notes, origin, and practical fit.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Compare Products | Good Default">
+    <meta name="twitter:description" content="Compare similar Good Default catalog items by category, materials notes, origin, and practical fit.">
     <link rel="icon" href="/assets/good-default-logo.png">
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,12 +117,12 @@
       <div class="max-w-[1600px] mx-auto flex flex-col md:flex-row justify-between gap-8">
         <div>
           <h2 class="font-serif font-black text-4xl uppercase tracking-tighter leading-none mb-4">Good<br>Default</h2>
-          <p class="text-stone-400 max-w-md">The searchable catalog of better household defaults. Research-backed, zero sponsored content.</p>
+          <p class="text-stone-600 max-w-md">The searchable catalog of better household defaults. Research-backed, zero sponsored content.</p>
           <p class="text-stone-500 max-w-xl mt-4 text-xs italic leading-relaxed">
             Some links may earn a small commission, including Amazon links. As an Amazon Associate I earn from qualifying purchases. No brand can pay to be listed; the catalog is built from materials, testing, and real-home usefulness.
           </p>
         </div>
-        <div class="flex flex-wrap gap-6 text-sm font-bold uppercase tracking-widest text-stone-400">
+        <div class="flex flex-wrap gap-6 text-sm font-bold uppercase tracking-widest text-stone-600">
           <a href="/" class="hover:text-white transition-colors">Home</a>
           <a href="/catalog/" class="hover:text-white transition-colors">Catalog</a>
           <a href="/p/" class="hover:text-white transition-colors">Posts</a>
@@ -301,7 +304,7 @@
             <thead>
               <tr>
                 <th class="w-1/4 pb-8 text-left align-bottom">
-                  <div class="text-xs font-bold text-stone-400 uppercase tracking-widest">Selected</div>
+                  <div class="text-xs font-bold text-stone-600 uppercase tracking-widest">Selected</div>
                   <div class="text-stone-900 font-serif text-xl font-black mt-1">Key notes</div>
                 </th>
                 ${columns.map((product) => product ? `
@@ -317,10 +320,10 @@
                   </th>
                 ` : `
                   <th class="w-1/4 px-4 pb-8 align-top">
-                    <div class="aspect-square w-full mb-4 border-2 border-dashed border-stone-300 rounded-sm flex items-center justify-center bg-stone-50 text-stone-300">
+                    <div class="aspect-square w-full mb-4 border-2 border-dashed border-stone-300 rounded-sm flex items-center justify-center bg-stone-50 text-stone-500">
                       <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8"></path><path d="M8 12h8"></path></svg>
                     </div>
-                    <div class="text-center text-xs font-bold uppercase tracking-widest text-stone-400">Add product</div>
+                    <div class="text-center text-xs font-bold uppercase tracking-widest text-stone-600">Add product</div>
                   </th>
                 `).join("")}
               </tr>
