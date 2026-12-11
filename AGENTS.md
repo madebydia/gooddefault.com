@@ -14,6 +14,7 @@ static when built.
   python3 scripts/sync-catalog-resources.py
   hugo --cleanDestinationDir --minify
   CHECK_ROOT=public python3 scripts/check-internal-links.py
+  python3 scripts/check_affiliate_links.py
   ```
 - Deploy: push to `main` → Actions syncs catalog resources, builds
   (`hugo --cleanDestinationDir --minify`), runs the link check, and uploads
@@ -31,6 +32,10 @@ static when built.
   `assets/catalog/` for templates (runs in CI before build).
 - `scripts/check-internal-links.py` — checks links, anchors, assets, product
   images in the generated output.
+- `scripts/check_affiliate_links.py` — checks source content: every Amazon
+  product link must carry `tag=gooddefault-20`, and no `amzn.to` shortlinks
+  anywhere in content/layouts/data (image CDN URLs exempt). Runs standalone;
+  `check-internal-links.py` also invokes it during the build+check pass.
 - `layouts/` — templates incl. robots + 404; `static/llms.txt` — machine
   summary; `static/CNAME` — domain; `dark-mode.css`, `styles.css`,
   `scripts/` (site JS) — frontend.
