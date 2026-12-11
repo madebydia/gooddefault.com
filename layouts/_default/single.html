@@ -363,9 +363,10 @@
                 <div class="space-y-8">
                   {{ range $relatedPosts }}
                     {{ $relatedImage := partial "post-image-src.html" . }}
+                    {{ $relatedTitle := .Title }}
                     <a href="{{ .RelPermalink }}" class="group block no-underline">
                       <div class="aspect-[4/3] bg-stone-100 mb-3 border border-stone-200 overflow-hidden">
-                        {{ with $relatedImage }}<img src="{{ . }}" alt="{{ $.Title }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">{{ end }}
+                        {{ with $relatedImage }}<img src="{{ . }}" alt="{{ $relatedTitle }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">{{ end }}
                       </div>
                       <p class="text-[10px] font-black uppercase tracking-widest text-stone-500 mb-1">{{ .Params.category | default "Guide" }}</p>
                       <h5 class="font-serif font-bold text-sm text-stone-900 leading-tight group-hover:underline">{{ .Title }}</h5>
@@ -388,9 +389,10 @@
               <div class="grid gap-8 sm:grid-cols-2">
                 {{ range $relatedPosts }}
                   {{ $relatedImage := partial "post-image-src.html" . }}
+                  {{ $relatedTitle := .Title }}
                   <a href="{{ .RelPermalink }}" class="group block no-underline">
                     <div class="aspect-[4/3] bg-stone-100 mb-3 border border-stone-200 overflow-hidden">
-                      {{ with $relatedImage }}<img src="{{ . }}" alt="{{ $.Title }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">{{ end }}
+                      {{ with $relatedImage }}<img src="{{ . }}" alt="{{ $relatedTitle }}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">{{ end }}
                     </div>
                     <p class="text-[10px] font-black uppercase tracking-widest text-stone-500 mb-1">{{ .Params.category | default "Guide" }}</p>
                     <h5 class="font-serif font-bold text-base text-stone-900 leading-tight group-hover:underline">{{ .Title }}</h5>
