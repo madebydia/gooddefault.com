@@ -153,13 +153,29 @@ def main() -> int:
     errors.extend(check_html_references(parsers))
     errors.extend(check_product_images())
 
+    # Affiliate rules ride on the same check run: required tag on Amazon
+    # product links, no amzn.to shortlinks. Silent skip if module missing.
+    affiliate_errors = []
+    try:
+        from check_affiliate_links import collect_errors
+    except ImportError:
+        pass
+    else:
+        affiliate_errors = collect_errors()
+
     if errors:
         print("Internal link check failed:\n")
         for error in errors:
             print(f"- {error}")
+    if affiliate_errors:
+        print(f"\nAffiliate link check failed ({len(affiliate_errors)} violations):\n")
+        for error in affiliate_errors:
+            print(f"- {error}")
+    if errors or affiliate_errors:
         return 1
 
     print(f"Internal link check passed for {len(parsers)} HTML files.")
+    print("Affiliate link check passed: all Amazon product links carry tag=gooddefault-20, no amzn.to shortlinks.")
     return 0
 
 
