@@ -5,6 +5,9 @@ on:
     - cron: "7 14 * * 3"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 env:
   SITE_URL: https://gooddefault.com/
 
