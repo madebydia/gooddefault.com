@@ -142,7 +142,7 @@
     </header>
 
     <nav class="border-b border-stone-200 bg-brand-bg sticky top-0 z-10">
-      <ul class="flex items-center gap-8 overflow-x-auto no-scrollbar px-6 md:px-12 py-4 text-xs md:text-sm font-bold uppercase tracking-widest text-stone-500 whitespace-nowrap max-w-[1440px] mx-auto">
+      <ul class="flex items-center gap-8 overflow-x-auto no-scrollbar px-6 md:px-12 py-4 text-xs md:text-sm font-bold uppercase tracking-widest text-[#6b655f] whitespace-nowrap max-w-[1440px] mx-auto">
         <li><a href="/" class="hover:text-stone-900 transition-colors">Start Here</a></li>
         <li><a href="/p/" class="text-stone-900 border-b-2 border-stone-900 pb-1">Posts</a></li>
         <li><a href="/catalog/" class="hover:text-stone-900 transition-colors">Catalog</a></li>
@@ -194,7 +194,7 @@
                   <div class="absolute top-4 left-4 bg-white border-2 border-stone-900 px-4 py-1 font-bold text-xs uppercase tracking-widest">Latest</div>
                 </div>
                 <div class="max-w-2xl">
-                  <span class="text-xs font-bold text-stone-500 uppercase tracking-widest mb-4 block">{{ .Params.category }}</span>
+                  <span class="text-xs font-bold text-[#6b655f] uppercase tracking-widest mb-4 block">{{ .Params.category }}</span>
                   <h3 class="font-serif font-black text-4xl lg:text-5xl leading-tight text-stone-900 mb-4 group-hover:underline decoration-4 underline-offset-4">{{ .Title }}</h3>
                   <p class="text-xl text-stone-600 leading-relaxed">{{ .Description }}</p>
                 </div>
@@ -211,7 +211,7 @@
                   <div class="relative mb-4 border-[3px] border-stone-900 overflow-hidden aspect-square bg-stone-100">
                     {{ with $postImage }}<img src="{{ . }}" alt="{{ $p.Title }}" class="w-full h-full object-cover painterly-filter transition-transform duration-700 group-hover:scale-105">{{ end }}
                   </div>
-                  <span class="text-xs font-bold text-stone-500 uppercase tracking-widest mb-2 block">{{ .Params.category }}</span>
+                  <span class="text-xs font-bold text-[#6b655f] uppercase tracking-widest mb-2 block">{{ .Params.category }}</span>
                   <h3 class="font-serif font-black text-2xl leading-tight text-stone-900 group-hover:underline decoration-2 underline-offset-2">{{ .Title }}</h3>
                 </a>
               </article>
