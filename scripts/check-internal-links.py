@@ -154,14 +154,9 @@ def main() -> int:
     errors.extend(check_product_images())
 
     # Affiliate rules ride on the same check run: required tag on Amazon
-    # product links, no amzn.to shortlinks. Silent skip if module missing.
-    affiliate_errors = []
-    try:
-        from check_affiliate_links import collect_errors
-    except ImportError:
-        pass
-    else:
-        affiliate_errors = collect_errors()
+    # product links, no amzn.to shortlinks.
+    from check_affiliate_links import collect_errors as collect_affiliate_errors
+    affiliate_errors = collect_affiliate_errors()
 
     if errors:
         print("Internal link check failed:\n")

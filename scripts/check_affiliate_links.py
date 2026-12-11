@@ -74,17 +74,7 @@ def collect_errors() -> list[str]:
                             f"{rel}:{lineno}: Amazon product link missing tag={TAG}: {url}"
                         )
 
-    if errors:
-        print(f"Affiliate link check failed ({len(errors)} violations):\n")
-        for error in errors:
-            print(f"- {error}")
-        return 1
-
-    print(
-        f"Affiliate link check passed: {product_count} Amazon product links all carry "
-        f"tag={TAG}; {shortlink_count} amzn.to shortlinks."
-    )
-    return 0
+    return errors
 
 
 def main() -> int:
